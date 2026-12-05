@@ -29,7 +29,7 @@ First Expired, First Out: prioriza la salida de los medicamentos con la fecha de
 ## Ejecución del programa
 
 ```bash
-python trabajo_programacion.py
+python TF-IS274-Farmasalud.py
 ```
 
 ## Contexto académico
