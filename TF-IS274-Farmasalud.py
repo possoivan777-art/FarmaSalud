@@ -201,12 +201,12 @@ def menuPrincipal():
     # Datos iniciales
     codigo = ["MED01", "MED01", "MED03", "MED04", "MED05"]
 
-    nombre = ["Paracetamol 500mg", "Paracetamol 500mg",
-              "Ibuprofeno 400mg", "Medicamento 4", "Centrum"]
+    nombre = ["Amoxicilina 500mg", "Paracetamol 500mg",
+              "Ibuprofeno 400mg", "Captopril 25mg", "Centrum"]
 
     lote = ["L001", "L002", "L203", "L310", "L205"]
 
-    stock = [15, 20, 15, 50, 30]
+    stock = [9, 20, 15, 50, 30]
 
     stock_minimo = [10, 10, 10, 20, 20]
 
